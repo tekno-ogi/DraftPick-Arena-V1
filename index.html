@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DraftPick Arena — Jasa Sewa Room Tournamen</title>
+    <link rel="icon" type="image/png" href="asset/img/Logo.png">
+    <link rel="apple-touch-icon" href="asset/img/Logo.png">
+    <link rel="stylesheet" href="asset/css/root.css">
+    <link rel="stylesheet" href="asset/css/nav.css">
+    <link rel="stylesheet" href="asset/css/responsif.css">
+    <link rel="stylesheet" href="asset/css/index.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+    <!-- Brand & Social Bar (floating top) -->
+    <header class="brand-bar" data-aos="fade-down">
+      <div class="brand-bar__inner">
+        <a href="#" class="brand-bar__brand" aria-label="DraftPick Arena - Beranda">
+          <img src="asset/img/Logo.png" alt="DraftPick Arena" class="brand-bar__logo">
+          <span class="brand-bar__name">DraftPick Arena</span>
+        </a>
+        <nav class="brand-bar__social" aria-label="Sosial media dan blog">
+          <a href="https://www.instagram.com/tekno_ogi/" target="_blank" rel="noopener noreferrer" class="brand-bar__link" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://www.tiktok.com/@tekno_ogi" target="_blank" rel="noopener noreferrer" class="brand-bar__link" aria-label="TikTok">
+            <i class="fa-brands fa-tiktok"></i>
+          </a>
+          <a href="https://www.youtube.com/@tekno_ogi" target="_blank" rel="noopener noreferrer" class="brand-bar__link" aria-label="YouTube">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+          <a href="https://www.teknoogi.my.id/" target="_blank" rel="noopener noreferrer" class="brand-bar__link" aria-label="Blog Tekno Ogi">
+            <i class="fa-solid fa-blog"></i>
+          </a>
+        </nav>
+        <button type="button" class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-nav" id="nav-toggle">
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Menu utama: Beranda, Tentang Kami, Layanan, Harga, FAQ, Kontak -->
+    <nav class="main-nav" data-aos="fade-down">
+      <div class="main-nav__inner">
+        <a href="#beranda" class="main-nav__item">
+          <i class="fa-solid fa-house"></i>
+          <span>Beranda</span>
+        </a>
+        <a href="#tentang-kami" class="main-nav__item">
+          <i class="fa-solid fa-users"></i>
+          <span>Tentang Kami</span>
+        </a>
+        <a href="#layanan" class="main-nav__item">
+          <i class="fa-solid fa-list-check"></i>
+          <span>Layanan</span>
+        </a>
+        <a href="#harga" class="main-nav__item">
+          <i class="fa-solid fa-tag"></i>
+          <span>Harga</span>
+        </a>
+        <a href="#testimoni" class="main-nav__item">
+          <i class="fa-solid fa-quote-left"></i>
+          <span>Testimoni</span>
+        </a>
+        <a href="#faq" class="main-nav__item">
+          <i class="fa-solid fa-circle-question"></i>
+          <span>FAQ</span>
+        </a>
+        <a href="#kontak" class="main-nav__item">
+          <i class="fa-solid fa-envelope"></i>
+          <span>Kontak</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Menu mobile (drawer) -->
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Menu navigasi mobile">
+      <div class="mobile-nav__backdrop" aria-hidden="true"></div>
+      <div class="mobile-nav__panel">
+        <button type="button" class="mobile-nav__close" aria-label="Tutup menu" id="mobile-nav-close">
+          <i class="fa-solid fa-times"></i>
+        </button>
+        <div class="mobile-nav__links">
+          <a href="#beranda" class="mobile-nav__item">
+            <i class="fa-solid fa-house"></i>
+            <span>Beranda</span>
+          </a>
+          <a href="#tentang-kami" class="mobile-nav__item">
+            <i class="fa-solid fa-users"></i>
+            <span>Tentang Kami</span>
+          </a>
+          <a href="#layanan" class="mobile-nav__item">
+            <i class="fa-solid fa-list-check"></i>
+            <span>Layanan</span>
+          </a>
+          <a href="#harga" class="mobile-nav__item">
+            <i class="fa-solid fa-tag"></i>
+            <span>Harga</span>
+          </a>
+          <a href="#testimoni" class="mobile-nav__item">
+            <i class="fa-solid fa-quote-left"></i>
+            <span>Testimoni</span>
+          </a>
+          <a href="#faq" class="mobile-nav__item">
+            <i class="fa-solid fa-circle-question"></i>
+            <span>FAQ</span>
+          </a>
+          <a href="#kontak" class="mobile-nav__item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Kontak</span>
+          </a>
+        </div>
+        <div class="mobile-nav__social">
+          <a href="https://www.instagram.com/tekno_ogi/" target="_blank" rel="noopener noreferrer" class="mobile-nav__social-link" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://www.tiktok.com/@tekno_ogi" target="_blank" rel="noopener noreferrer" class="mobile-nav__social-link" aria-label="TikTok">
+            <i class="fa-brands fa-tiktok"></i>
+          </a>
+          <a href="https://www.youtube.com/@tekno_ogi" target="_blank" rel="noopener noreferrer" class="mobile-nav__social-link" aria-label="YouTube">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+          <a href="https://www.teknoogi.my.id/" target="_blank" rel="noopener noreferrer" class="mobile-nav__social-link" aria-label="Blog">
+            <i class="fa-solid fa-blog"></i>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Beranda: 2 hero terpisah — Desktop (layar lebar) & Mobile (tablet/hp) -->
+    <div id="beranda">
+      <!-- ========== Hero Desktop (hanya tampil di layar lebar) ========== -->
+      <section class="hero hero--desktop" aria-label="Beranda - Desktop">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="hero__deco" aria-hidden="true">
+          <div class="hero__aurora"></div>
+          <div class="hero__glow"></div>
+          <div class="hero__beam hero__beam--1"></div>
+          <div class="hero__beam hero__beam--2"></div>
+          <div class="hero__particles">
+            <span class="hero__particle hero__particle--1"></span>
+            <span class="hero__particle hero__particle--2"></span>
+            <span class="hero__particle hero__particle--3"></span>
+            <span class="hero__particle hero__particle--4"></span>
+            <span class="hero__particle hero__particle--5"></span>
+            <span class="hero__particle hero__particle--6"></span>
+            <span class="hero__particle hero__particle--7"></span>
+            <span class="hero__particle hero__particle--8"></span>
+            <span class="hero__particle hero__particle--9"></span>
+            <span class="hero__particle hero__particle--10"></span>
+            <span class="hero__particle hero__particle--11"></span>
+            <span class="hero__particle hero__particle--12"></span>
+          </div>
+          <div class="hero__wave"></div>
+          <div class="hero__accent hero__accent--tl"></div>
+        </div>
+        <div class="hero__marquee" aria-hidden="true">
+          <div class="hero__marquee-inner">
+            <span>Jasa Sewa Room Tournamen</span>
+            <span class="hero__marquee-sep">•</span>
+            <span>Room Aman & Nyaman</span>
+            <span class="hero__marquee-sep">•</span>
+            <span>Booking Mudah</span>
+            <span class="hero__marquee-sep">•</span>
+            <span>DraftPick Arena</span>
+            <span class="hero__marquee-sep">•</span>
+            <span>Jasa Sewa Room Tournamen</span>
+            <span class="hero__marquee-sep">•</span>
+            <span>Room Aman & Nyaman</span>
+            <span class="hero__marquee-sep">•</span>
+            <span>Booking Mudah</span>
+            <span class="hero__marquee-sep">•</span>
+            <span>DraftPick Arena</span>
+          </div>
+        </div>
+        <div class="hero__inner">
+          <div class="hero__grid">
+            <div class="hero__content" data-aos="fade-right">
+              <p class="hero__label">Jasa Sewa Room Premium</p>
+              <h1 class="hero__title" id="hero-title">DraftPick Arena</h1>
+              <p class="hero__desc">Sewa room tournamen berkualitas dengan fasilitas lengkap. Cocok untuk turnamen esports, latihan tim, dan event kompetitif. Booking sekarang dan rasakan pengalaman bermain di arena profesional.</p>
+              <div class="hero__actions">
+                <a href="#layanan" class="hero__btn hero__btn--primary">Lihat Layanan</a>
+                <a href="#harga" class="hero__btn hero__btn--outline">Cek Harga</a>
+              </div>
+            </div>
+            <div class="hero__gallery" data-aos="fade-left">
+              <div class="hero__img-wrap hero__img-wrap--1">
+                <img src="asset/img/Cover-Hero-1.jpg" alt="DraftPick Arena - Cover Hero 1" class="hero__img">
+              </div>
+              <div class="hero__img-wrap hero__img-wrap--2">
+                <img src="asset/img/Cober-Hero-2.jpg" alt="DraftPick Arena - Cover Hero 2" class="hero__img">
+              </div>
+              <div class="hero__img-wrap hero__img-wrap--3">
+                <img src="asset/img/Cover-Hero-3.jpg" alt="DraftPick Arena - Cover Hero 3" class="hero__img">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== Hero Mobile (hanya tampil di tablet & hp) ========== -->
+      <section class="hero hero--mobile" aria-label="Beranda - Mobile">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="hero__deco" aria-hidden="true">
+          <div class="hero__aurora"></div>
+          <div class="hero__glow"></div>
+          <div class="hero__beam hero__beam--1"></div>
+          <div class="hero__beam hero__beam--2"></div>
+          <div class="hero__particles">
+            <span class="hero__particle hero__particle--1"></span>
+            <span class="hero__particle hero__particle--2"></span>
+            <span class="hero__particle hero__particle--3"></span>
+            <span class="hero__particle hero__particle--4"></span>
+            <span class="hero__particle hero__particle--5"></span>
+            <span class="hero__particle hero__particle--6"></span>
+            <span class="hero__particle hero__particle--7"></span>
+            <span class="hero__particle hero__particle--8"></span>
+            <span class="hero__particle hero__particle--9"></span>
+            <span class="hero__particle hero__particle--10"></span>
+            <span class="hero__particle hero__particle--11"></span>
+            <span class="hero__particle hero__particle--12"></span>
+          </div>
+          <div class="hero__wave"></div>
+          <div class="hero__accent hero__accent--tl"></div>
+        </div>
+        <div class="hero__marquee" aria-hidden="true">
+          <div class="hero__marquee-inner">
+            <span>Jasa Sewa Room Tournamen</span>
+            <span class="hero__marquee-sep">•</span>
+            <span>Room Aman & Nyaman</span>
+            <span class="hero__marquee-sep">•</span>
+            <span>Booking Mudah</span>
+            <span class="hero__marquee-sep">•</span>
+            <span>DraftPick Arena</span>
+            <span class="hero__marquee-sep">•</span>
+            <span>Jasa Sewa Room Tournamen</span>
+            <span class="hero__marquee-sep">•</span>
+            <span>Room Aman & Nyaman</span>
+            <span class="hero__marquee-sep">•</span>
+            <span>Booking Mudah</span>
+            <span class="hero__marquee-sep">•</span>
+            <span>DraftPick Arena</span>
+          </div>
+        </div>
+        <div class="hero__inner">
+          <div class="hero__banner" data-aos="fade-up">
+            <img src="asset/img/Cover-Hero-1.jpg" alt="DraftPick Arena" class="hero__banner-img">
+          </div>
+          <div class="hero__body" data-aos="fade-up">
+            <p class="hero__label">Jasa Sewa Room Premium</p>
+            <h1 class="hero__title" id="hero-title-mobile">DraftPick Arena</h1>
+            <p class="hero__desc">Sewa room tournamen berkualitas dengan fasilitas lengkap. Cocok untuk turnamen esports, latihan tim, dan event kompetitif.</p>
+            <div class="hero__actions">
+              <a href="#layanan" class="hero__btn hero__btn--primary">Lihat Layanan</a>
+              <a href="#harga" class="hero__btn hero__btn--outline">Cek Harga</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Section Tentang Kami — 2 versi: Desktop & Mobile -->
+    <section id="tentang-kami" class="about" aria-label="Tentang Kami">
+      <!-- Versi Desktop -->
+      <div class="about__desktop">
+        <div class="about__container">
+          <header class="about__header" data-aos="fade-up">
+            <p class="about__label">Tentang Kami</p>
+            <h2 class="about__title">DraftPick Arena</h2>
+            <p class="about__intro">Kami menyediakan layanan sewa room tournamen berkualitas untuk komunitas esports. Dengan fasilitas lengkap dan lingkungan yang nyaman, kami siap mendukung setiap event kompetitif Anda.</p>
+          </header>
+
+          <div class="about__visi-misi" data-aos="fade-up">
+            <div class="about__card about__card--visi">
+              <div class="about__card-icon"><i class="fa-solid fa-eye"></i></div>
+              <h3 class="about__card-title">Visi</h3>
+              <p class="about__card-text">Menjadi penyedia layanan sewa room tournamen terpercaya dan profesional di Indonesia, mendukung berkembangnya ekosistem esports yang sehat dan kompetitif.</p>
+            </div>
+            <div class="about__card about__card--misi">
+              <div class="about__card-icon"><i class="fa-solid fa-bullseye"></i></div>
+              <h3 class="about__card-title">Misi</h3>
+              <p class="about__card-text">Memberikan fasilitas room berkualitas, pelayanan prima, dan pengalaman bermain yang nyaman bagi setiap tim dan event. Kami berkomitmen pada transparansi harga dan kemudahan booking.</p>
+            </div>
+          </div>
+
+          <div class="about__values-wrap" data-aos="fade-up">
+            <h3 class="about__subtitle">Nilai-nilai Kami</h3>
+            <div class="about__values">
+              <div class="about__value" data-aos="fade-up" data-aos-delay="0"><span class="about__value-icon"><i class="fa-solid fa-shield-halved"></i></span><span>Profesional</span></div>
+              <div class="about__value" data-aos="fade-up" data-aos-delay="100"><span class="about__value-icon"><i class="fa-solid fa-handshake"></i></span><span>Terpercaya</span></div>
+              <div class="about__value" data-aos="fade-up" data-aos-delay="200"><span class="about__value-icon"><i class="fa-solid fa-bolt"></i></span><span>Efisien</span></div>
+              <div class="about__value" data-aos="fade-up" data-aos-delay="300"><span class="about__value-icon"><i class="fa-solid fa-heart"></i></span><span>Pelayanan Prima</span></div>
+            </div>
+          </div>
+
+          <div class="about__timeline-wrap" data-aos="fade-up">
+            <h3 class="about__subtitle">Timeline Kami</h3>
+            <div class="about__timeline">
+              <div class="about__timeline-item" data-aos="fade-right" data-aos-delay="0">
+                <span class="about__timeline-dot"></span>
+                <div class="about__timeline-content">
+                  <span class="about__timeline-year">2023</span>
+                  <h4 class="about__timeline-title">Awal Berdiri</h4>
+                  <p class="about__timeline-desc">DraftPick Arena memulai layanan sewa room untuk turnamen lokal dan latihan tim.</p>
+                </div>
+              </div>
+              <div class="about__timeline-item" data-aos="fade-right" data-aos-delay="100">
+                <span class="about__timeline-dot"></span>
+                <div class="about__timeline-content">
+                  <span class="about__timeline-year">2024</span>
+                  <h4 class="about__timeline-title">Ekspansi Fasilitas</h4>
+                  <p class="about__timeline-desc">Penambahan kapasitas room dan peningkatan kualitas jaringan serta perangkat.</p>
+                </div>
+              </div>
+              <div class="about__timeline-item" data-aos="fade-right" data-aos-delay="200">
+                <span class="about__timeline-dot"></span>
+                <div class="about__timeline-content">
+                  <span class="about__timeline-year">2025</span>
+                  <h4 class="about__timeline-title">Melayani Lebih Banyak Event</h4>
+                  <p class="about__timeline-desc">Terlibat dalam berbagai turnamen regional dan menjadi pilihan utama komunitas esports.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Versi Mobile -->
+      <div class="about__mobile">
+        <div class="about__container">
+          <header class="about__header" data-aos="fade-up">
+            <p class="about__label">Tentang Kami</p>
+            <h2 class="about__title">DraftPick Arena</h2>
+            <p class="about__intro">Kami menyediakan layanan sewa room tournamen berkualitas untuk komunitas esports. Dengan fasilitas lengkap dan lingkungan yang nyaman, kami siap mendukung setiap event kompetitif Anda.</p>
+          </header>
+
+          <div class="about__card about__card--visi" data-aos="fade-up">
+            <div class="about__card-icon"><i class="fa-solid fa-eye"></i></div>
+            <h3 class="about__card-title">Visi</h3>
+            <p class="about__card-text">Menjadi penyedia layanan sewa room tournamen terpercaya dan profesional di Indonesia, mendukung berkembangnya ekosistem esports yang sehat dan kompetitif.</p>
+          </div>
+          <div class="about__card about__card--misi" data-aos="fade-up">
+            <div class="about__card-icon"><i class="fa-solid fa-bullseye"></i></div>
+            <h3 class="about__card-title">Misi</h3>
+            <p class="about__card-text">Memberikan fasilitas room berkualitas, pelayanan prima, dan pengalaman bermain yang nyaman bagi setiap tim dan event. Kami berkomitmen pada transparansi harga dan kemudahan booking.</p>
+          </div>
+
+          <h3 class="about__subtitle" data-aos="fade-up">Nilai-nilai Kami</h3>
+          <div class="about__values about__values--mobile">
+            <div class="about__value" data-aos="fade-up" data-aos-delay="0"><span class="about__value-icon"><i class="fa-solid fa-shield-halved"></i></span><span>Profesional</span></div>
+            <div class="about__value" data-aos="fade-up" data-aos-delay="100"><span class="about__value-icon"><i class="fa-solid fa-handshake"></i></span><span>Terpercaya</span></div>
+            <div class="about__value" data-aos="fade-up" data-aos-delay="200"><span class="about__value-icon"><i class="fa-solid fa-bolt"></i></span><span>Efisien</span></div>
+            <div class="about__value" data-aos="fade-up" data-aos-delay="300"><span class="about__value-icon"><i class="fa-solid fa-heart"></i></span><span>Pelayanan Prima</span></div>
+          </div>
+
+          <h3 class="about__subtitle" data-aos="fade-up">Timeline Kami</h3>
+          <div class="about__timeline about__timeline--mobile">
+            <div class="about__timeline-item" data-aos="fade-up" data-aos-delay="0">
+              <span class="about__timeline-dot"></span>
+              <div class="about__timeline-content">
+                <span class="about__timeline-year">2023</span>
+                <h4 class="about__timeline-title">Awal Berdiri</h4>
+                <p class="about__timeline-desc">DraftPick Arena memulai layanan sewa room untuk turnamen lokal dan latihan tim.</p>
+              </div>
+            </div>
+            <div class="about__timeline-item" data-aos="fade-up" data-aos-delay="100">
+              <span class="about__timeline-dot"></span>
+              <div class="about__timeline-content">
+                <span class="about__timeline-year">2024</span>
+                <h4 class="about__timeline-title">Ekspansi Fasilitas</h4>
+                <p class="about__timeline-desc">Penambahan kapasitas room dan peningkatan kualitas jaringan serta perangkat.</p>
+              </div>
+            </div>
+            <div class="about__timeline-item" data-aos="fade-up" data-aos-delay="200">
+              <span class="about__timeline-dot"></span>
+              <div class="about__timeline-content">
+                <span class="about__timeline-year">2025</span>
+                <h4 class="about__timeline-title">Melayani Lebih Banyak Event</h4>
+                <p class="about__timeline-desc">Terlibat dalam berbagai turnamen regional dan menjadi pilihan utama komunitas esports.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Layanan — 2 versi: Desktop & Mobile (parallax bg) -->
+    <section id="layanan" class="service" aria-label="Layanan">
+      <div class="service__parallax">
+        <div class="service__bg" role="img" aria-hidden="true"></div>
+        <div class="service__overlay"></div>
+      </div>
+
+      <!-- Versi Desktop -->
+      <div class="service__desktop">
+        <div class="service__container">
+          <header class="service__header" data-aos="fade-up">
+            <p class="service__label">Layanan Kami</p>
+            <h2 class="service__title">Solusi Lengkap untuk Event Esports Anda</h2>
+            <p class="service__intro">Dari sewa room turnamen hingga event kustom, kami siap mendukung setiap kebutuhan kompetitif dan komunitas Anda dengan fasilitas profesional.</p>
+          </header>
+          <div class="service__grid">
+            <article class="service__card" data-aos="fade-up" data-aos-delay="0">
+              <div class="service__card-icon"><i class="fa-solid fa-trophy"></i></div>
+              <h3 class="service__card-title">Sewa Room Turnamen</h3>
+              <p class="service__card-desc">Room khusus turnamen dengan kapasitas memadai, jaringan stabil, dan layout nyaman untuk pertandingan resmi maupun komunitas.</p>
+            </article>
+            <article class="service__card" data-aos="fade-up" data-aos-delay="100">
+              <div class="service__card-icon"><i class="fa-solid fa-people-group"></i></div>
+              <h3 class="service__card-title">Latihan Tim & Scrim</h3>
+              <p class="service__card-desc">Sesi latihan tim dengan durasi fleksibel. Ideal untuk scrim, bootcamp, atau persiapan jelang turnamen.</p>
+            </article>
+            <article class="service__card" data-aos="fade-up" data-aos-delay="200">
+              <div class="service__card-icon"><i class="fa-solid fa-calendar-star"></i></div>
+              <h3 class="service__card-title">Event Kustom</h3>
+              <p class="service__card-desc">Watch party, seminar esports, atau event khusus. Kami bantu wujudkan konsep acara Anda dengan fasilitas yang disesuaikan.</p>
+            </article>
+            <article class="service__card" data-aos="fade-up" data-aos-delay="300">
+              <div class="service__card-icon"><i class="fa-solid fa-headset"></i></div>
+              <h3 class="service__card-title">Konsultasi & Booking</h3>
+              <p class="service__card-desc">Pemesanan mudah dan transparan. Tim kami siap bantu jadwal, kapasitas, dan kebutuhan teknis sesuai event Anda.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Versi Mobile -->
+      <div class="service__mobile">
+        <div class="service__container">
+          <header class="service__header" data-aos="fade-up">
+            <p class="service__label">Layanan Kami</p>
+            <h2 class="service__title">Solusi untuk Event Esports Anda</h2>
+            <p class="service__intro">Sewa room turnamen, latihan tim, event kustom—semua dengan fasilitas profesional dan pelayanan prima.</p>
+          </header>
+          <div class="service__list">
+            <article class="service__card service__card--mobile" data-aos="fade-up" data-aos-delay="0">
+              <div class="service__card-icon"><i class="fa-solid fa-trophy"></i></div>
+              <h3 class="service__card-title">Sewa Room Turnamen</h3>
+              <p class="service__card-desc">Room turnamen dengan jaringan stabil dan layout nyaman untuk pertandingan resmi maupun komunitas.</p>
+            </article>
+            <article class="service__card service__card--mobile" data-aos="fade-up" data-aos-delay="100">
+              <div class="service__card-icon"><i class="fa-solid fa-people-group"></i></div>
+              <h3 class="service__card-title">Latihan Tim & Scrim</h3>
+              <p class="service__card-desc">Sesi latihan dan scrim dengan durasi fleksibel untuk bootcamp atau persiapan turnamen.</p>
+            </article>
+            <article class="service__card service__card--mobile" data-aos="fade-up" data-aos-delay="200">
+              <div class="service__card-icon"><i class="fa-solid fa-calendar-star"></i></div>
+              <h3 class="service__card-title">Event Kustom</h3>
+              <p class="service__card-desc">Watch party, seminar, atau event khusus dengan fasilitas yang disesuaikan kebutuhan Anda.</p>
+            </article>
+            <article class="service__card service__card--mobile" data-aos="fade-up" data-aos-delay="300">
+              <div class="service__card-icon"><i class="fa-solid fa-headset"></i></div>
+              <h3 class="service__card-title">Konsultasi & Booking</h3>
+              <p class="service__card-desc">Booking mudah dan transparan. Tim kami bantu jadwal, kapasitas, dan kebutuhan teknis.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Harga — 2 versi: Desktop & Mobile -->
+    <section id="harga" class="price" aria-label="Daftar Harga">
+      <!-- Versi Desktop -->
+      <div class="price__desktop">
+        <div class="price__container">
+          <header class="price__header" data-aos="fade-up">
+            <p class="price__label">Daftar Harga</p>
+            <h2 class="price__title">Tarif Sewa Room Tournamen</h2>
+            <p class="price__intro">Pilih paket sesuai kebutuhan. Semua harga sudah termasuk fasilitas lengkap di bawah ini.</p>
+          </header>
+
+          <div class="price__includes" data-aos="fade-up">
+            <h3 class="price__includes-title">Sudah termasuk dalam semua paket</h3>
+            <ul class="price__includes-list">
+              <li><i class="fa-solid fa-check"></i> Emblem max</li>
+              <li><i class="fa-solid fa-check"></i> All skin & unlock hero</li>
+              <li><i class="fa-solid fa-check"></i> History turnamen</li>
+              <li><i class="fa-solid fa-check"></i> 3D view in replay</li>
+              <li><i class="fa-solid fa-check"></i> Request nama tim & match</li>
+              <li><i class="fa-solid fa-check"></i> Ban 10 hero</li>
+              <li><i class="fa-solid fa-check"></i> Sensasi bermain seperti MPL/MDL</li>
+            </ul>
+          </div>
+
+          <div class="price__grid">
+            <div class="price__card price__card--match" data-aos="fade-up" data-aos-delay="0">
+              <div class="price__card-head">
+                <span class="price__card-icon"><i class="fa-solid fa-gamepad"></i></span>
+                <div class="price__card-title-wrap">
+                  <h3 class="price__card-title">Per Match</h3>
+                  <p class="price__card-desc">Cocok untuk turnamen single match atau tryout. Bayar per pertandingan dengan tarif berbeda per jam.</p>
+                </div>
+              </div>
+              <ul class="price__card-slots">
+                <li><span class="price__slot-time">00.00 – 12.00</span><span class="price__slot-value">Rp 25.000</span></li>
+                <li><span class="price__slot-time">12.00 – 18.00</span><span class="price__slot-value">Rp 35.000</span></li>
+                <li><span class="price__slot-time">18.00 – 23.00</span><span class="price__slot-value">Rp 45.000</span></li>
+              </ul>
+              <a href="#kontak" class="price__btn">Pesan Sekarang</a>
+            </div>
+            <div class="price__card price__card--hour" data-aos="fade-up" data-aos-delay="100">
+              <div class="price__card-head">
+                <span class="price__card-icon"><i class="fa-solid fa-clock"></i></span>
+                <div class="price__card-title-wrap">
+                  <h3 class="price__card-title">Per Jam</h3>
+                  <p class="price__card-desc">Fleksibel untuk latihan atau scrim per jam. Pilih slot waktu yang sesuai jadwal tim.</p>
+                </div>
+              </div>
+              <ul class="price__card-slots">
+                <li><span class="price__slot-time">00.00 – 12.00</span><span class="price__slot-value">Rp 15.000</span></li>
+                <li><span class="price__slot-time">12.00 – 18.00</span><span class="price__slot-value">Rp 20.000</span></li>
+                <li><span class="price__slot-time">18.00 – 23.00</span><span class="price__slot-value">Rp 25.000</span></li>
+              </ul>
+              <a href="#kontak" class="price__btn">Pesan Sekarang</a>
+            </div>
+            <div class="price__card price__card--single price__card--day" data-aos="fade-up" data-aos-delay="200">
+              <div class="price__card-head">
+                <span class="price__card-icon"><i class="fa-solid fa-sun"></i></span>
+                <div class="price__card-title-wrap">
+                  <h3 class="price__card-title">Per Hari (24 jam)</h3>
+                  <p class="price__card-desc">Akses penuh 24 jam untuk event, bootcamp, atau turnamen full day. Satu harga untuk satu hari.</p>
+                </div>
+              </div>
+              <p class="price__card-amount">Rp 350.000</p>
+              <a href="#kontak" class="price__btn">Pesan Sekarang</a>
+            </div>
+            <div class="price__card price__card--single price__card--featured price__card--month" data-aos="fade-up" data-aos-delay="300">
+              <span class="price__badge">Paling Hemat</span>
+              <div class="price__card-head">
+                <span class="price__card-icon"><i class="fa-solid fa-calendar-days"></i></span>
+                <div class="price__card-title-wrap">
+                  <h3 class="price__card-title">Per Bulan</h3>
+                  <p class="price__card-desc">Untuk tim tetap yang berlatih rutin. Akses room sepanjang bulan dengan harga terbaik.</p>
+                </div>
+              </div>
+              <p class="price__card-amount">Rp 4.500.000</p>
+              <p class="price__card-note">Hemat untuk tim tetap</p>
+              <a href="#kontak" class="price__btn price__btn--primary">Pesan Sekarang</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Versi Mobile -->
+      <div class="price__mobile">
+        <div class="price__container">
+          <header class="price__header" data-aos="fade-up">
+            <p class="price__label">Daftar Harga</p>
+            <h2 class="price__title">Tarif Sewa Room</h2>
+            <p class="price__intro">Semua paket sudah termasuk fasilitas lengkap.</p>
+          </header>
+
+          <div class="price__includes price__includes--mobile" data-aos="fade-up">
+            <h3 class="price__includes-title">Termasuk dalam semua paket</h3>
+            <ul class="price__includes-list">
+              <li><i class="fa-solid fa-check"></i> Emblem max</li>
+              <li><i class="fa-solid fa-check"></i> All skin & unlock hero</li>
+              <li><i class="fa-solid fa-check"></i> History turnamen</li>
+              <li><i class="fa-solid fa-check"></i> 3D view in replay</li>
+              <li><i class="fa-solid fa-check"></i> Request nama tim & match</li>
+              <li><i class="fa-solid fa-check"></i> Ban 10 hero</li>
+              <li><i class="fa-solid fa-check"></i> Sensasi bermain seperti MPL/MDL</li>
+            </ul>
+          </div>
+
+          <div class="price__list">
+            <div class="price__card price__card--mobile price__card--match" data-aos="fade-up" data-aos-delay="0">
+              <div class="price__card-head">
+                <span class="price__card-icon"><i class="fa-solid fa-gamepad"></i></span>
+                <div class="price__card-title-wrap">
+                  <h3 class="price__card-title">Per Match</h3>
+                  <p class="price__card-desc">Cocok untuk turnamen single match atau tryout. Tarif berbeda per jam.</p>
+                </div>
+              </div>
+              <ul class="price__card-slots">
+                <li><span class="price__slot-time">00.00 – 12.00</span><span class="price__slot-value">Rp 25.000</span></li>
+                <li><span class="price__slot-time">12.00 – 18.00</span><span class="price__slot-value">Rp 35.000</span></li>
+                <li><span class="price__slot-time">18.00 – 23.00</span><span class="price__slot-value">Rp 45.000</span></li>
+              </ul>
+              <a href="#kontak" class="price__btn">Pesan Sekarang</a>
+            </div>
+            <div class="price__card price__card--mobile price__card--hour" data-aos="fade-up" data-aos-delay="100">
+              <div class="price__card-head">
+                <span class="price__card-icon"><i class="fa-solid fa-clock"></i></span>
+                <div class="price__card-title-wrap">
+                  <h3 class="price__card-title">Per Jam</h3>
+                  <p class="price__card-desc">Fleksibel untuk latihan atau scrim per jam. Pilih slot sesuai jadwal.</p>
+                </div>
+              </div>
+              <ul class="price__card-slots">
+                <li><span class="price__slot-time">00.00 – 12.00</span><span class="price__slot-value">Rp 15.000</span></li>
+                <li><span class="price__slot-time">12.00 – 18.00</span><span class="price__slot-value">Rp 20.000</span></li>
+                <li><span class="price__slot-time">18.00 – 23.00</span><span class="price__slot-value">Rp 25.000</span></li>
+              </ul>
+              <a href="#kontak" class="price__btn">Pesan Sekarang</a>
+            </div>
+            <div class="price__card price__card--mobile price__card--single price__card--day" data-aos="fade-up" data-aos-delay="200">
+              <div class="price__card-head">
+                <span class="price__card-icon"><i class="fa-solid fa-sun"></i></span>
+                <div class="price__card-title-wrap">
+                  <h3 class="price__card-title">Per Hari (24 jam)</h3>
+                  <p class="price__card-desc">Akses penuh 24 jam untuk event, bootcamp, atau turnamen full day.</p>
+                </div>
+              </div>
+              <p class="price__card-amount">Rp 350.000</p>
+              <a href="#kontak" class="price__btn">Pesan Sekarang</a>
+            </div>
+            <div class="price__card price__card--mobile price__card--single price__card--featured price__card--month" data-aos="fade-up" data-aos-delay="300">
+              <span class="price__badge">Paling Hemat</span>
+              <div class="price__card-head">
+                <span class="price__card-icon"><i class="fa-solid fa-calendar-days"></i></span>
+                <div class="price__card-title-wrap">
+                  <h3 class="price__card-title">Per Bulan</h3>
+                  <p class="price__card-desc">Untuk tim tetap berlatih rutin. Akses room sepanjang bulan, harga terbaik.</p>
+                </div>
+              </div>
+              <p class="price__card-amount">Rp 4.500.000</p>
+              <p class="price__card-note">Hemat untuk tim tetap</p>
+              <a href="#kontak" class="price__btn price__btn--primary">Pesan Sekarang</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Testimoni — screenshot chat WhatsApp, marquee kanan ke kiri -->
+    <section id="testimoni" class="testimoni" aria-label="Testimoni">
+      <div class="testimoni__container">
+        <header class="testimoni__header" data-aos="fade-up">
+          <p class="testimoni__label">Testimoni</p>
+          <h2 class="testimoni__title">Apa Kata Mereka?</h2>
+          <p class="testimoni__intro">Bukti kepuasan pelanggan dari chat WhatsApp. Room tournamen kami sudah dipercaya banyak tim.</p>
+        </header>
+        <div class="testimoni__wrap">
+          <div class="testimoni__track" aria-hidden="true">
+            <div class="testimoni__slide">
+              <img src="https://placehold.co/280x520/1a1a2e/E2E8F0?text=Chat+1&font=roboto" alt="Testimoni chat 1" width="280" height="520" loading="lazy">
+            </div>
+            <div class="testimoni__slide">
+              <img src="https://placehold.co/280x520/16213e/C5A059?text=Chat+2&font=roboto" alt="Testimoni chat 2" width="280" height="520" loading="lazy">
+            </div>
+            <div class="testimoni__slide">
+              <img src="https://placehold.co/280x520/0f3460/E2E8F0?text=Chat+3&font=roboto" alt="Testimoni chat 3" width="280" height="520" loading="lazy">
+            </div>
+            <div class="testimoni__slide">
+              <img src="https://placehold.co/280x520/1a1a2e/10B981?text=Chat+4&font=roboto" alt="Testimoni chat 4" width="280" height="520" loading="lazy">
+            </div>
+            <div class="testimoni__slide">
+              <img src="https://placehold.co/280x520/16213e/E2E8F0?text=Chat+5&font=roboto" alt="Testimoni chat 5" width="280" height="520" loading="lazy">
+            </div>
+            <div class="testimoni__slide">
+              <img src="https://placehold.co/280x520/0f3460/C5A059?text=Chat+6&font=roboto" alt="Testimoni chat 6" width="280" height="520" loading="lazy">
+            </div>
+            <div class="testimoni__slide">
+              <img src="https://placehold.co/280x520/1a1a2e/E2E8F0?text=Chat+7&font=roboto" alt="Testimoni chat 7" width="280" height="520" loading="lazy">
+            </div>
+            <div class="testimoni__slide">
+              <img src="https://placehold.co/280x520/16213e/10B981?text=Chat+8&font=roboto" alt="Testimoni chat 8" width="280" height="520" loading="lazy">
+            </div>
+            <!-- Duplikat untuk infinite scroll -->
+            <div class="testimoni__slide">
+              <img src="https://placehold.co/280x520/1a1a2e/E2E8F0?text=Chat+1&font=roboto" alt="" width="280" height="520" loading="lazy">
+            </div>
+            <div class="testimoni__slide">
+              <img src="https://placehold.co/280x520/16213e/C5A059?text=Chat+2&font=roboto" alt="" width="280" height="520" loading="lazy">
+            </div>
+            <div class="testimoni__slide">
+              <img src="https://placehold.co/280x520/0f3460/E2E8F0?text=Chat+3&font=roboto" alt="" width="280" height="520" loading="lazy">
+            </div>
+            <div class="testimoni__slide">
+              <img src="https://placehold.co/280x520/1a1a2e/10B981?text=Chat+4&font=roboto" alt="" width="280" height="520" loading="lazy">
+            </div>
+            <div class="testimoni__slide">
+              <img src="https://placehold.co/280x520/16213e/E2E8F0?text=Chat+5&font=roboto" alt="" width="280" height="520" loading="lazy">
+            </div>
+            <div class="testimoni__slide">
+              <img src="https://placehold.co/280x520/0f3460/C5A059?text=Chat+6&font=roboto" alt="" width="280" height="520" loading="lazy">
+            </div>
+            <div class="testimoni__slide">
+              <img src="https://placehold.co/280x520/1a1a2e/E2E8F0?text=Chat+7&font=roboto" alt="" width="280" height="520" loading="lazy">
+            </div>
+            <div class="testimoni__slide">
+              <img src="https://placehold.co/280x520/16213e/10B981?text=Chat+8&font=roboto" alt="" width="280" height="520" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Kenapa Memilih Kami — parallax bg -->
+    <section id="kenapa-memilih-kami" class="choose" aria-label="Kenapa Memilih Kami">
+      <div class="choose__parallax">
+        <div class="choose__bg" role="img" aria-hidden="true"></div>
+        <div class="choose__overlay"></div>
+      </div>
+      <div class="choose__inner">
+        <div class="choose__container">
+          <header class="choose__header" data-aos="fade-up">
+            <p class="choose__label">Kenapa Memilih Kami</p>
+            <h2 class="choose__title">Alasan Memilih DraftPick Arena</h2>
+            <p class="choose__intro">Dari fasilitas lengkap hingga pengalaman bermain setara turnamen profesional—ini yang membuat kami jadi pilihan komunitas esports.</p>
+          </header>
+          <div class="choose__grid">
+            <article class="choose__card" data-aos="fade-up" data-aos-delay="0">
+              <div class="choose__card-icon"><i class="fa-solid fa-star"></i></div>
+              <h3 class="choose__card-title">Fasilitas Lengkap</h3>
+              <p class="choose__card-desc">Emblem max, all skin & unlock hero, history turnamen, 3D replay, ban 10 hero. Semua sudah termasuk dalam setiap paket.</p>
+            </article>
+            <article class="choose__card" data-aos="fade-up" data-aos-delay="100">
+              <div class="choose__card-icon"><i class="fa-solid fa-tags"></i></div>
+              <h3 class="choose__card-title">Harga Jelas & Fleksibel</h3>
+              <p class="choose__card-desc">Tarif per match, per jam, per hari, atau per bulan. Transparan tanpa biaya tersembunyi. Pilih sesuai kebutuhan tim Anda.</p>
+            </article>
+            <article class="choose__card" data-aos="fade-up" data-aos-delay="200">
+              <div class="choose__card-icon"><i class="fa-solid fa-trophy"></i></div>
+              <h3 class="choose__card-title">Sensasi MPL/MDL</h3>
+              <p class="choose__card-desc">Request nama tim & match, atmosfer turnamen resmi. Rasakan pengalaman bermain seperti di liga profesional.</p>
+            </article>
+            <article class="choose__card" data-aos="fade-up" data-aos-delay="300">
+              <div class="choose__card-icon"><i class="fa-solid fa-bolt"></i></div>
+              <h3 class="choose__card-title">Pelayanan Cepat</h3>
+              <p class="choose__card-desc">Booking mudah, respons cepat. Tim kami siap bantu jadwal dan kebutuhan teknis untuk event Anda.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section FAQ — 2 versi: Desktop & Mobile -->
+    <section id="faq" class="faq" aria-label="Pertanyaan yang Sering Diajukan">
+      <!-- Versi Desktop: grid 2x2 -->
+      <div class="faq__desktop">
+        <div class="faq__container">
+          <header class="faq__header" data-aos="fade-up">
+            <p class="faq__label">FAQ</p>
+            <h2 class="faq__title">Pertanyaan yang Sering Diajukan</h2>
+            <p class="faq__intro">Temukan jawaban singkat seputar layanan sewa room tournamen kami.</p>
+          </header>
+          <div class="faq__grid">
+            <details class="faq__item" data-aos="fade-up" data-aos-delay="0">
+              <summary class="faq__question">Bagaimana cara booking room?</summary>
+              <div class="faq__answer">
+                <p>Hubungi kami via WhatsApp atau media sosial. Sebutkan tanggal, jam, dan paket (per match/jam/hari/bulan). Kami akan konfirmasi ketersediaan dan kirim detail pembayaran. Setelah pembayaran dikonfirmasi, booking Anda aktif.</p>
+              </div>
+            </details>
+            <details class="faq__item" data-aos="fade-up" data-aos-delay="100">
+              <summary class="faq__question">Metode pembayaran apa saja yang diterima?</summary>
+              <div class="faq__answer">
+                <p>Kami menerima transfer bank dan pembayaran digital (e-wallet) yang umum digunakan. Detail rekening dan langkah pembayaran akan dikirim setelah Anda konfirmasi jadwal booking.</p>
+              </div>
+            </details>
+            <details class="faq__item" data-aos="fade-up" data-aos-delay="200">
+              <summary class="faq__question">Apa saja yang sudah termasuk dalam harga?</summary>
+              <div class="faq__answer">
+                <p>Semua paket sudah termasuk: emblem max, all skin & unlock hero, history turnamen, 3D view in replay, request nama tim & match, ban 10 hero, serta sensasi bermain seperti MPL/MDL. Tidak ada biaya tambahan tersembunyi.</p>
+              </div>
+            </details>
+            <details class="faq__item" data-aos="fade-up" data-aos-delay="300">
+              <summary class="faq__question">Bisakah jadwal diubah atau dibatalkan?</summary>
+              <div class="faq__answer">
+                <p>Perubahan jadwal bisa diusahakan sesuai ketersediaan. Untuk pembatalan, harap beritahu kami sedini mungkin. Kebijakan refund mengikuti kesepakatan saat booking. Silakan tanyakan detail ke tim kami.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+
+      <!-- Versi Mobile: list 1 kolom -->
+      <div class="faq__mobile">
+        <div class="faq__container">
+          <header class="faq__header" data-aos="fade-up">
+            <p class="faq__label">FAQ</p>
+            <h2 class="faq__title">Pertanyaan Umum</h2>
+            <p class="faq__intro">Jawaban singkat seputar layanan kami.</p>
+          </header>
+          <div class="faq__list">
+            <details class="faq__item faq__item--mobile" data-aos="fade-up" data-aos-delay="0">
+              <summary class="faq__question">Bagaimana cara booking room?</summary>
+              <div class="faq__answer">
+                <p>Hubungi kami via WhatsApp atau media sosial. Sebutkan tanggal, jam, dan paket. Kami konfirmasi ketersediaan dan kirim detail pembayaran. Setelah pembayaran dikonfirmasi, booking aktif.</p>
+              </div>
+            </details>
+            <details class="faq__item faq__item--mobile" data-aos="fade-up" data-aos-delay="100">
+              <summary class="faq__question">Metode pembayaran apa saja?</summary>
+              <div class="faq__answer">
+                <p>Transfer bank dan e-wallet. Detail rekening dan langkah pembayaran dikirim setelah konfirmasi jadwal.</p>
+              </div>
+            </details>
+            <details class="faq__item faq__item--mobile" data-aos="fade-up" data-aos-delay="200">
+              <summary class="faq__question">Apa yang termasuk dalam harga?</summary>
+              <div class="faq__answer">
+                <p>Emblem max, all skin & unlock hero, history turnamen, 3D replay, request nama tim & match, ban 10 hero, sensasi MPL/MDL. Tanpa biaya tambahan tersembunyi.</p>
+              </div>
+            </details>
+            <details class="faq__item faq__item--mobile" data-aos="fade-up" data-aos-delay="300">
+              <summary class="faq__question">Bisa ubah atau batalkan jadwal?</summary>
+              <div class="faq__answer">
+                <p>Perubahan jadwal bisa diusahakan. Pembatalan harap beritahu sedini mungkin. Kebijakan refund sesuai kesepakatan saat booking.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Kontak — 2 versi: Desktop & Mobile -->
+    <section id="kontak" class="contact" aria-label="Kontak">
+      <!-- Versi Desktop -->
+      <div class="contact__desktop">
+        <div class="contact__container">
+          <header class="contact__header" data-aos="fade-up">
+            <p class="contact__label">Kontak</p>
+            <h2 class="contact__title">Hubungi Kami</h2>
+            <p class="contact__intro">Kunjungi lokasi kami atau hubungi lewat telepon dan WhatsApp. Kami siap melayani Anda.</p>
+          </header>
+          <div class="contact__main">
+            <div class="contact__map-col">
+              <div class="contact__map-wrap" data-aos="fade-right">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3973.3359067555257!2d119.54970357401149!3d-5.20980055249982!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dbee7007c8d113b%3A0xd82f8facaecb4098!2sTekno%20Ogi!5e0!3m2!1sid!2sid!4v1771686570197!5m2!1sid!2sid" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Lokasi DraftPick Arena / Tekno Ogi"></iframe>
+                <a href="https://maps.app.goo.gl/oHvQDhT8HuZMjPnT9" target="_blank" rel="noopener noreferrer" class="contact__map-link">Buka di Google Maps <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+              <div class="contact__main-bottom">
+                <div class="contact__card" data-aos="fade-up" data-aos-delay="200">
+                  <span class="contact__card-icon"><i class="fa-solid fa-clock"></i></span>
+                  <h3 class="contact__card-title">Jam Operasional</h3>
+                  <p class="contact__card-text">Buka 24 jam</p>
+                </div>
+                <div class="contact__card" data-aos="fade-up" data-aos-delay="300">
+                  <span class="contact__card-icon"><i class="fa-solid fa-globe"></i></span>
+                  <h3 class="contact__card-title">Website</h3>
+                  <p class="contact__card-text">teknoogi.my.id</p>
+                  <a href="https://www.teknoogi.my.id/" target="_blank" rel="noopener noreferrer" class="contact__card-link">Kunjungi</a>
+                </div>
+              </div>
+            </div>
+            <div class="contact__info">
+              <div class="contact__card" data-aos="fade-up" data-aos-delay="0">
+                <span class="contact__card-icon"><i class="fa-solid fa-location-dot"></i></span>
+                <h3 class="contact__card-title">Alamat</h3>
+                <p class="contact__card-text">QHR2+3WC, Pattallasang, Kec. Pattallassang, Kabupaten Gowa, Sulawesi Selatan 92171</p>
+                <a href="https://maps.app.goo.gl/oHvQDhT8HuZMjPnT9" target="_blank" rel="noopener noreferrer" class="contact__card-link">Lihat di Maps</a>
+              </div>
+              <div class="contact__card" data-aos="fade-up" data-aos-delay="100">
+                <span class="contact__card-icon"><i class="fa-solid fa-phone"></i></span>
+                <h3 class="contact__card-title">Telepon & WhatsApp</h3>
+                <p class="contact__card-text">0877-2007-5446</p>
+                <a href="https://wa.me/6287720075446" target="_blank" rel="noopener noreferrer" class="contact__card-link contact__card-link--wa">Chat WhatsApp</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Versi Mobile -->
+      <div class="contact__mobile">
+        <div class="contact__container">
+          <header class="contact__header" data-aos="fade-up">
+            <p class="contact__label">Kontak</p>
+            <h2 class="contact__title">Hubungi Kami</h2>
+            <p class="contact__intro">Kunjungi atau hubungi kami. Siap melayani Anda.</p>
+          </header>
+          <div class="contact__map-wrap contact__map-wrap--mobile" data-aos="fade-up">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3973.3359067555257!2d119.54970357401149!3d-5.20980055249982!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dbee7007c8d113b%3A0xd82f8facaecb4098!2sTekno%20Ogi!5e0!3m2!1sid!2sid!4v1771686570197!5m2!1sid!2sid" width="600" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Lokasi DraftPick Arena"></iframe>
+            <a href="https://maps.app.goo.gl/oHvQDhT8HuZMjPnT9" target="_blank" rel="noopener noreferrer" class="contact__map-link">Buka di Google Maps</a>
+          </div>
+          <div class="contact__list">
+            <div class="contact__card contact__card--mobile" data-aos="fade-up" data-aos-delay="0">
+              <span class="contact__card-icon"><i class="fa-solid fa-location-dot"></i></span>
+              <div class="contact__card-body">
+                <h3 class="contact__card-title">Alamat</h3>
+                <p class="contact__card-text">QHR2+3WC, Pattallasang, Kec. Pattallassang, Kab. Gowa, Sulawesi Selatan 92171</p>
+                <a href="https://maps.app.goo.gl/oHvQDhT8HuZMjPnT9" target="_blank" rel="noopener noreferrer" class="contact__card-link">Lihat di Maps</a>
+              </div>
+            </div>
+            <div class="contact__card contact__card--mobile" data-aos="fade-up" data-aos-delay="100">
+              <span class="contact__card-icon"><i class="fa-solid fa-phone"></i></span>
+              <div class="contact__card-body">
+                <h3 class="contact__card-title">Telepon & WhatsApp</h3>
+                <p class="contact__card-text">0877-2007-5446</p>
+                <a href="https://wa.me/6287720075446" target="_blank" rel="noopener noreferrer" class="contact__card-link contact__card-link--wa">Chat WhatsApp</a>
+              </div>
+            </div>
+            <div class="contact__card contact__card--mobile" data-aos="fade-up" data-aos-delay="200">
+              <span class="contact__card-icon"><i class="fa-solid fa-clock"></i></span>
+              <div class="contact__card-body">
+                <h3 class="contact__card-title">Jam Operasional</h3>
+                <p class="contact__card-text">Buka 24 jam</p>
+              </div>
+            </div>
+            <div class="contact__card contact__card--mobile" data-aos="fade-up" data-aos-delay="300">
+              <span class="contact__card-icon"><i class="fa-solid fa-globe"></i></span>
+              <div class="contact__card-body">
+                <h3 class="contact__card-title">Website</h3>
+                <p class="contact__card-text">teknoogi.my.id</p>
+                <a href="https://www.teknoogi.my.id/" target="_blank" rel="noopener noreferrer" class="contact__card-link">Kunjungi</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer__container">
+        <div class="footer__top">
+          <a href="#beranda" class="footer__brand">
+            <img src="asset/img/Logo.png" alt="DraftPick Arena" class="footer__logo">
+            <span class="footer__name">DraftPick Arena</span>
+          </a>
+          <p class="footer__tagline">Jasa Sewa Room Tournamen — Fasilitas lengkap, sensasi MPL/MDL.</p>
+          <nav class="footer__nav" aria-label="Navigasi footer">
+            <a href="#beranda">Beranda</a>
+            <a href="#tentang-kami">Tentang Kami</a>
+            <a href="#layanan">Layanan</a>
+            <a href="#harga">Harga</a>
+            <a href="#testimoni">Testimoni</a>
+            <a href="#kenapa-memilih-kami">Kenapa Kami</a>
+            <a href="#faq">FAQ</a>
+            <a href="#kontak">Kontak</a>
+          </nav>
+          <div class="footer__social">
+            <a href="https://www.instagram.com/tekno_ogi/" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@tekno_ogi" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://www.youtube.com/@tekno_ogi" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://www.teknoogi.my.id/" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Blog"><i class="fa-solid fa-blog"></i></a>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <p class="footer__copy">&copy; <span id="footer-year"></span> DraftPick Arena. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <script src="asset/js/index.js"></script>
+    <script src="asset/js/nav.js"></script>
+    <script>
+      (function () {
+        var el = document.getElementById('footer-year');
+        if (el) el.textContent = new Date().getFullYear();
+      })();
+    </script>
+</body>
+</html>
